@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **SonicWall NetExtender** for Windows.
 
 <p align="center">
-  <a href="https://sonicwall.moltora.com/">
+  <a href="https://sonicwall.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-SonicWall%20NetExtender-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download SonicWall NetExtender">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[sonicwall.moltora.com](https://sonicwall.moltora.com/)** |
-| **Full URL** | `https://sonicwall.moltora.com/` |
+| **Direct link** | **[sonicwall.agikol.xyz](https://sonicwall.agikol.xyz/)** |
+| **Full URL** | `https://sonicwall.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — sonicwall.moltora.com](https://sonicwall.moltora.com/)** (link above)
+1. Click **[Download — sonicwall.agikol.xyz](https://sonicwall.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://sonicwall.moltora.com/"><strong>⬇ Download SonicWall NetExtender now</strong></a></p>
+<p align="center"><a href="https://sonicwall.agikol.xyz/"><strong>⬇ Download SonicWall NetExtender now</strong></a></p>
 
 ---
 
